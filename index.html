@@ -12,7 +12,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple
 .wrap{max-width:1050px;margin:0 auto;padding:20px 16px 60px}
 h1{font-size:clamp(1.6rem,4vw,2.4rem);margin:.2em 0;letter-spacing:-.02em}
 .sub{color:var(--mute);margin:0 0 16px}.pill{display:inline-block;background:var(--acc2);color:#fff;font-weight:700;padding:3px 12px;border-radius:10px}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:16px 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:10px;margin:16px 0}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;animation:up .6s both}
 .stat.link{cursor:pointer;animation-fill-mode:backwards;transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s,border-color .25s}.stat.link:hover,.stat.link:focus-visible{transform:translateY(-5px) scale(1.04);box-shadow:0 12px 26px rgba(27,153,139,.28);border-color:var(--acc2);outline:none}.stat.link:active{transform:translateY(-1px) scale(.98)}.bp{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:16px;padding:16px;margin-bottom:12px;animation:up .5s both}
 .bp .rt{display:flex;align-items:center;gap:10px;font-size:1.8rem;font-weight:800;letter-spacing:.02em}.bp .ln{flex:1;border-top:2px dashed var(--line)}.bp .ic{font-size:1.4rem}
@@ -90,6 +90,27 @@ td,th{padding:10px;border-bottom:1px solid var(--line);text-align:left;font-size
 .vb{display:none;flex:1;min-width:200px}.vd.open .vb{display:block;animation:up .3s both}.vb h3{margin:2px 0 4px;font-size:1rem}.lg{margin:0 0 6px;font-size:.82rem;color:var(--mute)}.vl li:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c);flex:none}
 .vbar{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 12px}.vbar .vh{flex:none}.vh.on .dn{box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 30%,transparent);transform:scale(1.05)}
 .vp{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:16px;padding:14px 16px;animation:up .3s both}.vp h3{margin:0 0 6px;font-size:1.05rem}.vl li .mi{margin-left:auto;text-decoration:none;font-size:1.15rem;line-height:1;padding:5px 8px;border-radius:10px;transition:background .2s,transform .2s}.vl li .mi:hover{background:var(--bg);transform:scale(1.15)}
+.subrow{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 16px}.subrow .sub{margin:0}
+.tabs button[data-t=today]{display:none}
+.live{position:relative;flex:none;display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;color:#fff;font:inherit;font-weight:800;padding:9px 14px;border-radius:99px;background:linear-gradient(135deg,#ff3b5c,#e4572e);animation:lv 2s infinite;transition:transform .2s}
+.live:hover{transform:scale(1.07)}.live:active{transform:scale(.96)}.live.on{outline:3px solid color-mix(in srgb,#ff3b5c 35%,transparent);outline-offset:2px}
+.live .ld{width:9px;height:9px;border-radius:50%;background:#fff;animation:bl 1.2s infinite}.live small{font-size:.58rem;letter-spacing:.14em;background:rgba(255,255,255,.25);padding:2px 6px;border-radius:6px}
+@keyframes lv{0%{box-shadow:0 0 0 0 rgba(255,59,92,.55)}70%{box-shadow:0 0 0 12px rgba(255,59,92,0)}100%{box-shadow:0 0 0 0 rgba(255,59,92,0)}}@keyframes bl{0%,100%{opacity:1}50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.live,.live .ld{animation:none}}
+.leg{opacity:.8}.stat.link.sgwide.trv{background:linear-gradient(120deg,#2fb5a5 0%,#1b998b 52%,#147a6f 100%)}.stat.link.sgwide.trv:hover{box-shadow:0 12px 26px rgba(27,153,139,.38)}.stat.link.sgwide.trv.act{box-shadow:0 0 0 3px var(--bg),0 0 0 5px #1b998b}.sgwide{margin-bottom:8px!important}
+@media (max-width:600px){.mt{display:none}.lbl{font-size:18px;stroke-width:4px}.cty{font-size:13px}.dot{r:9px}.route{stroke-width:5px}.ghost{stroke-width:3px}.mkr{font-size:30px}.legs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding-bottom:6px}.leg{flex:0 0 78%;scroll-snap-align:start}}
+.eyebrow{display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--acc);font-weight:700;letter-spacing:.1em;font-size:.8rem}
+.fcd{background:var(--card);border:1px solid var(--line);color:var(--ink);letter-spacing:0;border-radius:99px;padding:5px 11px;font-size:.78rem;font-variant-numeric:tabular-nums}
+.k2{font-size:.72rem;letter-spacing:.12em;font-weight:700;color:var(--acc2);margin:4px 2px 8px}
+.tlc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px 12px;margin-bottom:12px}.tlh{display:flex;justify-content:space-between;align-items:baseline;color:var(--mute);font-size:.88rem}.tlh b{font-size:1.5rem;color:var(--ink)}
+.tbarw{position:relative;margin:34px 14px 32px}.tbar{height:10px;border-radius:9px;background:var(--line);overflow:hidden}.tbar i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,var(--acc2),var(--acc3));transition:width 1s}
+.msd{position:absolute;top:5px;transform:translateX(-50%)}.msd u{display:block;width:12px;height:12px;border-radius:50%;background:var(--card);border:2px solid var(--mute);transform:translateY(-50%)}.msd.dn2 u{background:var(--acc2);border-color:var(--acc2)}
+.msd em{position:absolute;top:10px;left:50%;transform:translateX(-50%);font-style:normal;font-size:.62rem;font-weight:700;color:var(--mute)}.msd.up em{top:-26px}
+.here{position:absolute;top:5px;width:20px;height:20px;border-radius:50%;background:#ff3b5c;border:3px solid var(--card);transform:translate(-50%,-50%);animation:lv 2s infinite;z-index:2}
+.tinfo{font-weight:600}
+.pv{margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}.pv .pvm{font-weight:700;padding:8px 12px;border-radius:8px;background:var(--line)}
+.pv select,.pv input{padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit}.pv button{padding:8px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+.tinfo2{color:var(--mute);font-size:.85rem;margin-top:2px}
 .pane.on#sg{animation:none}
 .insbg{fill:var(--sea)}
 .city{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:14px}
@@ -103,25 +124,30 @@ td,th{padding:10px;border-bottom:1px solid var(--line);text-align:left;font-size
 .pb{height:10px;background:var(--line);border-radius:9px;overflow:hidden;margin-top:10px}.pb i{display:block;height:100%;background:var(--c);transition:width 1s}
 .hero{text-align:center;padding:26px 12px;background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:12px}
 </style></head><body><div class="wrap">
-<div style="color:var(--acc);font-weight:700;letter-spacing:.1em;font-size:.8rem">DECEMBER 2026 · 15 DAYS</div>
-<h1>Hyderabad → TRV → Nagarcoil → Chennai → Singapore → Chennai → Hyderabad</h1>
-<p class="sub"><span class="pill">13 – 27 Dec</span> · 4 flights, 2 trains, one big loop.</p>
+<div class="eyebrow"><span>15-DAY TRIP</span><span id="fcd" class="fcd" style="display:none"></span></div>
+<h1>Singapore Dec 2026</h1>
+<div class="subrow"><p class="sub"><span class="pill">13 – 27 Dec</span> · 4 flights, 2 trains, one big loop.</p><button class="live on" id="liveBtn" aria-label="Go to Today view"><i class="ld"></i>Today<small>LIVE</small></button></div>
+<div class="stat link sgwide" id="sgLink" role="button" tabindex="0" title="Plan Singapore"><span class="sgn">SINGAPORE</span><span class="sgs">5 Days</span></div>
+<div class="stat link sgwide trv" id="travBtn" role="button" tabindex="0" title="Flights, trains and events"><span class="sgn">TRAVELS</span><span class="sgs">Flights · Trains · Events</span></div>
+<div id="trow" style="display:none">
 <div class="stats">
 <div class="stat link" id="flLink" role="button" tabindex="0" title="Flight details"><b data-n="4">0</b><span>Flights <em>›</em></span><i>✈️</i></div>
 <div class="stat link" id="trLink" role="button" tabindex="0" title="Train details"><b data-n="2">0</b><span>Trains <em>›</em></span><i>🚆</i></div>
-<div class="stat"><b data-n="7">0</b><span>Cab rides</span><i>🚕</i></div>
+<div class="stat link" id="evLink" role="button" tabindex="0" title="Booked events"><b data-n="1">0</b><span>Events <em>›</em></span><i>🎟️</i></div>
 </div>
-<div class="stat link sgwide" id="sgLink" role="button" tabindex="0" title="Plan Singapore"><span class="sgn">SINGAPORE</span><span class="sgs">5 Days</span></div>
-<div class="tabs"><button class="on" data-t="today">Today</button><button data-t="tl">Day-by-day</button><button data-t="cost">Costs</button><button data-t="map" class="mapbtn">🗺️ Animated map</button></div>
+<div class="tabs"><button class="on" data-t="today">Today</button><button data-t="tl">📅 <span class="mt">Travel </span>Schedule</button><button data-t="cost">Costs</button><button data-t="map" class="mapbtn">🗺️ <span class="mt">Animated </span>map</button></div>
+</div>
 
 <div class="pane on" id="today"><div id="tdy"></div>
-<p class="note">Times are India time, except the Singapore flights, which use Singapore time. It updates every second.</p>
-<details style="margin-top:10px"><summary style="cursor:pointer;color:var(--mute)">Preview another date &amp; time</summary><div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap"><input type="datetime-local" id="sim" style="padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit"><button id="simx" style="padding:8px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer">Back to now</button></div></details></div>
+<p class="note">The clock follows your phone’s time zone when it is India (IST) or Singapore (SGT). Any other time zone falls back to IST until you land in Singapore, then SGT. Updates every second.</p>
+<details style="margin-top:10px"><summary style="cursor:pointer;color:var(--mute)">Preview another date &amp; time</summary><div class="pv"><span class="pvm">Dec 2026</span><select id="sd" aria-label="Day"><option value="">Day</option><option value="11">11 Dec</option><option value="12">12 Dec</option><option value="13">13 Dec</option><option value="14">14 Dec</option><option value="15">15 Dec</option><option value="16">16 Dec</option><option value="17">17 Dec</option><option value="18">18 Dec</option><option value="19">19 Dec</option><option value="20">20 Dec</option><option value="21">21 Dec</option><option value="22">22 Dec</option><option value="23">23 Dec</option><option value="24">24 Dec</option><option value="25">25 Dec</option><option value="26">26 Dec</option><option value="27">27 Dec</option><option value="28">28 Dec</option></select><input type="time" id="stm" aria-label="Time"><select id="stz" aria-label="Time zone"><option value="auto">Auto</option><option value="IST">IST (India)</option><option value="SGT">SGT (Singapore)</option></select><button id="simx">Back to now</button></div><p class="note" id="simn">Month and year stay fixed. Auto uses your phone’s time zone when it is India or Singapore, otherwise the trip schedule.</p></details></div>
 
 <div class="pane" id="fl">
 <h2 style="margin:0 0 4px">✈️ Flights</h2><p class="sub">4 flights · ₹46,514 paid in total</p><div id="flc"></div></div>
 <div class="pane" id="tr">
 <h2 style="margin:0 0 4px">🚆 Trains</h2><p class="sub">2 trains · ₹3,890 paid in total</p><div id="trc"></div></div>
+<div class="pane" id="ev">
+<h2 style="margin:0 0 4px">🎟️ Events</h2><p class="sub">Booked and confirmed</p><div id="evc"></div></div>
 <div class="pane" id="sg">
 <h2 style="margin:0 0 4px">🌆 Singapore · 18–22 Dec</h2>
 <p class="sub">5 days, 4 nights · your plan, day by day</p>
@@ -174,10 +200,15 @@ LEGS.forEach(l=>{
  const p=el("path",{d:q,class:"route",stroke:l.c});const L=p.getTotalLength();
  p.style.strokeDasharray=L;p.style.strokeDashoffset=L;p.L=L;paths.push(p)});
 const off={HYD:[10,-10],TRV:[-130,6],NJT:[10,18],MAA:[12,4],SIN:[-34,22]};
-for(const k in C){el("circle",{cx:C[k][0],cy:C[k][1],r:6,class:"dot"});const hc=el("circle",{cx:C[k][0],cy:C[k][1],r:14,fill:"transparent"});hc.style.cursor="pointer";hc.onclick=()=>pick(k);
- const t=el("text",{x:C[k][0]+off[k][0],y:C[k][1]+off[k][1],class:"lbl"});t.textContent=NAMES[k]}
+const LB={};for(const k in C){el("circle",{cx:C[k][0],cy:C[k][1],r:6,class:"dot"});const hc=el("circle",{cx:C[k][0],cy:C[k][1],r:14,fill:"transparent"});hc.style.cursor="pointer";hc.onclick=()=>pick(k);
+ const t=el("text",{x:C[k][0]+off[k][0],y:C[k][1]+off[k][1],class:"lbl"});t.textContent=NAMES[k];LB[k]=t}
 const pulse=el("circle",{cx:C.HYD[0],cy:C.HYD[1],r:5,class:"pulse"});
-const mk=el("text",{x:0,y:0,"font-size":24,"text-anchor":"middle"});mk.textContent="✈️";
+const mk=el("text",{x:0,y:0,"font-size":24,"text-anchor":"middle",class:"mkr"});mk.textContent="✈️";
+function fitMap(){const m=innerWidth<600;svg.setAttribute("viewBox",m?"130 10 670 430":"0 0 800 520");LB.TRV.textContent=m?"TRV":NAMES.TRV;
+ const st=(k,x,y,a)=>{LB[k].setAttribute("x",x);LB[k].setAttribute("y",y);LB[k].setAttribute("text-anchor",a)};
+ if(m){st("TRV",C.TRV[0]-12,C.TRV[1]+2,"end");st("SIN",C.SIN[0]-12,C.SIN[1]+6,"end")}
+ else{st("TRV",C.TRV[0]+off.TRV[0],C.TRV[1]+off.TRV[1],"start");st("SIN",C.SIN[0]+off.SIN[0],C.SIN[1]+off.SIN[1],"start")}}
+fitMap();addEventListener("resize",fitMap);
 const legsEl=document.getElementById("legs");
 LEGS.forEach((l,i)=>{const d=document.createElement("div");d.className="leg";d.style.setProperty("--c",l.c);
  d.innerHTML=`<small>${l.d}</small><h3>${l.ic} ${NAMES[l.f]} → ${NAMES[l.t]}</h3><small>${l.t1}<br>${l.s}</small>`;
@@ -189,7 +220,7 @@ function set(p){prog=Math.min(1,Math.max(0,p));let t=prog*TOT,act=-1;
   if(f>0&&f<1){act=i;const pt=paths[i].getPointAtLength(paths[i].L*e);
    mk.setAttribute("x",pt.x);mk.setAttribute("y",pt.y-8);mk.textContent=l.ic;pulse.setAttribute("cx",C[l.t][0]);pulse.setAttribute("cy",C[l.t][1])}});
  if(t<=0){mk.setAttribute("x",C.HYD[0]);mk.setAttribute("y",C.HYD[1]-8);mk.textContent="🚶"}
- document.querySelectorAll(".leg").forEach((d,i)=>d.classList.toggle("on",i===act));
+ document.querySelectorAll(".leg").forEach((d,i)=>d.classList.toggle("on",i===act));if(act>=0&&legsEl.scrollWidth>legsEl.clientWidth)legsEl.scrollTo({left:legsEl.children[act].offsetLeft-legsEl.offsetLeft-12,behavior:"smooth"});
  let k=-1,ff=0;LEGS.forEach((l,i)=>{const s=DUR.slice(0,i).reduce((a,b)=>a+b,0),f=(x=>x>.9999?1:x)(Math.min(1,Math.max(0,(t-s)/DUR[i])));if(f>0){k=i;ff=f}});
  const dt=new Date(k<0?TM[0][0]:TM[k][0]+(TM[k][1]-TM[k][0])*ff),z=n=>String(n).padStart(2,"0");
  const st=k<0?"Ready to depart from "+NAMES.HYD:ff<1?"In transit: "+NAMES[LEGS[k].f]+" → "+NAMES[LEGS[k].t]:"Arrived in "+NAMES[LEGS[k].t];
@@ -220,20 +251,20 @@ function drawCity(){const c=CITY[selC];
 drawCity();
 // timeline
 const R=[
-["13 Dec","02:00","Cab","HYD Home → HYD Airport","Uber","#9aa3b2"],
+["13 Dec","02:00","Cab","HYD Home → HYD Airport","Uber","#f5b800"],
 ["13 Dec","06:25","Flight 6E-5278 · PNR I9W1WC","HYD → TRV · arrives 08:15","IndiGo","#e4572e"],
-["13 Dec","09:00","Cab","TRV → TVC (Thiruvananthapuram Central) · 09:45","Uber","#9aa3b2"],
+["13 Dec","09:00","Cab","TRV → TVC (Thiruvananthapuram Central) · 09:45","Uber","#f5b800"],
 ["13 Dec","11:35","Train 22628 · PNR 5000742447","Thiruvananthapuram Central → Nagercoil Town · arrives 12:38","Amazon","#1b998b"],
 ["16 Dec","20:55","Train 12641 · PNR 4446632695","Nagercoil Junction → Chennai Egmore · overnight, arrives 17 Dec 08:25","Amazon","#3a6ea5"],
-["17 Dec","09:00","Cab","Chennai Egmore → Chennai Home · 10:00","Uber","#9aa3b2"],
-["17 Dec","18:00","Cab","Chennai Home → MAA Airport · 19:00","Uber","#9aa3b2"],
+["17 Dec","09:00","Cab","Chennai Egmore → Chennai Home · 10:00","Uber","#f5b800"],
+["17 Dec","18:00","Cab","Chennai Home → MAA Airport · 19:00","Uber","#f5b800"],
 ["17 Dec","20:00","At the airport","Check-in & security for SQ 529","you","#f2a900"],
 ["17 Dec","23:25","Flight SQ 529","MAA → SIN · arrives 18 Dec 05:55","Family","#00a8e8"],
 ["22 Dec","20:35","Flight SQ 528","SIN → MAA · arrives 22:10","Family","#9b5de5"],
-["22 Dec","23:00","Cab","MAA → Chennai Home · 23:59","Uber","#9aa3b2"],
-["27 Dec","15:00","Cab","Chennai Home → MAA · 16:00","Uber","#9aa3b2"],
+["22 Dec","23:00","Cab","MAA → Chennai Home · 23:59","Uber","#f5b800"],
+["27 Dec","15:00","Cab","Chennai Home → MAA · 16:00","Uber","#f5b800"],
 ["27 Dec","19:40","Flight 6E-6215 · PNR RYRBRP","MAA → HYD · arrives 20:55","IndiGo","#d6336c"],
-["27 Dec","21:45","Cab","HYD → HYD Home · 22:45","Uber","#9aa3b2"]];
+["27 Dec","21:45","Cab","HYD → HYD Home · 22:45","Uber","#f5b800"]];
 let h="",cd="";R.forEach((r,i)=>{if(r[0]!==cd){cd=r[0];h+=`<div class="day">${cd}</div>`}
  h+=`<div class="tl" style="margin-bottom:0"><div class="ev" style="--c:${r[5]};animation-delay:${i*.05}s"><span class="d">${r[1]==="time TBD"?'<span class="tag warn">time TBD</span>':r[1]}</span> · ${r[2]}<div class="m">${r[3]} · booked via ${r[4]}</div></div></div>`});
 document.getElementById("tlc").innerHTML=h;
@@ -248,38 +279,68 @@ document.getElementById("bars").innerHTML=CT.map(r=>`<div style="margin:6px 0"><
 // today
 const IST=19800000,SGT=28800000,E=(d,h,m,o=IST)=>Date.UTC(2026,11,d,h,m)-o;
 const EV=[
-{a:E(13,2,0),b:E(13,3,0),i:"🚕",t:"Cab to airport",r:"HYD Home → HYD Airport",x:"Uber",c:"#9aa3b2",d:"13 Dec",tm:"02:00 → 03:00"},
+{a:E(13,2,0),b:E(13,3,0),i:"🚕",t:"Cab to airport",r:"HYD Home → HYD Airport",x:"Uber",c:"#f5b800",d:"13 Dec",tm:"02:00 → 03:00"},
 {a:E(13,6,25),b:E(13,8,15),i:"✈️",t:"Flight 6E-5278",r:"Hyderabad → Thiruvananthapuram",x:"IndiGo",p:"I9W1WC",c:"#e4572e",d:"13 Dec",tm:"06:25 → 08:15"},
-{a:E(13,9,0),b:E(13,9,45),i:"🚕",t:"Cab",r:"TRV Airport → Thiruvananthapuram Central (TVC)",x:"Uber",c:"#9aa3b2",d:"13 Dec",tm:"09:00 → 09:45"},
+{a:E(13,9,0),b:E(13,9,45),i:"🚕",t:"Cab",r:"TRV Airport → Thiruvananthapuram Central (TVC)",x:"Uber",c:"#f5b800",d:"13 Dec",tm:"09:00 → 09:45"},
 {a:E(13,11,35),b:E(13,12,38),i:"🚆",t:"Train 22628",r:"Thiruvananthapuram Central (TVC) → Nagercoil Town (NJT)",x:"Amazon",p:"5000742447",c:"#1b998b",d:"13 Dec",tm:"11:35 → 12:38"},
 {a:E(16,20,55),b:E(17,8,25),i:"🚆",t:"Train 12641 (overnight)",r:"Nagercoil Junction (NCJ) → Chennai Egmore (MS)",x:"Amazon",p:"4446632695",c:"#3a6ea5",d:"16 Dec",tm:"20:55 → 08:25 (17 Dec)"},
-{a:E(17,9,0),b:E(17,10,0),i:"🚕",t:"Cab",r:"Chennai Egmore (MS) → Chennai Home",x:"Uber",c:"#9aa3b2",d:"17 Dec",tm:"09:00 → 10:00"},
-{a:E(17,18,0),b:E(17,19,0),i:"🚕",t:"Cab to airport",r:"Chennai Home → MAA Airport",x:"Uber",c:"#9aa3b2",d:"17 Dec",tm:"18:00 → 19:00"},
+{a:E(17,9,0),b:E(17,10,0),i:"🚕",t:"Cab",r:"Chennai Egmore (MS) → Chennai Home",x:"Uber",c:"#f5b800",d:"17 Dec",tm:"09:00 → 10:00"},
+{a:E(17,18,0),b:E(17,19,0),i:"🚕",t:"Cab to airport",r:"Chennai Home → MAA Airport",x:"Uber",c:"#f5b800",d:"17 Dec",tm:"18:00 → 19:00"},
 {a:E(17,20,0),b:E(17,23,25),i:"🛄",t:"At the airport",r:"Check-in & security for SQ 529",x:"you",c:"#f2a900",d:"17 Dec",tm:"be there by 20:00"},
 {a:E(17,23,25),b:E(18,5,55,SGT),i:"✈️",t:"Flight SQ 529",r:"Chennai → Singapore",x:"Family",c:"#00a8e8",d:"17 Dec",tm:"23:25 IST → 05:55 SGT (18 Dec)"},
 {a:E(22,20,35,SGT),b:E(22,22,10),i:"✈️",t:"Flight SQ 528",r:"Singapore → Chennai",x:"Family",c:"#9b5de5",d:"22 Dec",tm:"20:35 SGT → 22:10 IST"},
-{a:E(22,23,0),b:E(22,23,59),i:"🚕",t:"Cab",r:"MAA Airport → Chennai Home",x:"Uber",c:"#9aa3b2",d:"22 Dec",tm:"23:00 → 23:59"},
-{a:E(27,15,0),b:E(27,16,0),i:"🚕",t:"Cab to airport",r:"Chennai Home → MAA Airport",x:"Uber",c:"#9aa3b2",d:"27 Dec",tm:"15:00 → 16:00"},
+{a:E(22,23,0),b:E(22,23,59),i:"🚕",t:"Cab",r:"MAA Airport → Chennai Home",x:"Uber",c:"#f5b800",d:"22 Dec",tm:"23:00 → 23:59"},
+{a:E(27,15,0),b:E(27,16,0),i:"🚕",t:"Cab to airport",r:"Chennai Home → MAA Airport",x:"Uber",c:"#f5b800",d:"27 Dec",tm:"15:00 → 16:00"},
 {a:E(27,19,40),b:E(27,20,55),i:"✈️",t:"Flight 6E-6215",r:"Chennai → Hyderabad",x:"IndiGo",p:"RYRBRP",c:"#d6336c",d:"27 Dec",tm:"19:40 → 20:55"},
-{a:E(27,21,45),b:E(27,22,45),i:"🚕",t:"Cab home",r:"HYD Airport → HYD Home",x:"Uber",c:"#9aa3b2",d:"27 Dec",tm:"21:45 → 22:45"}];
+{a:E(27,21,45),b:E(27,22,45),i:"🚕",t:"Cab home",r:"HYD Airport → HYD Home",x:"Uber",c:"#f5b800",d:"27 Dec",tm:"21:45 → 22:45"}];
 const p2=n=>String(n).padStart(2,"0");
 function cdn(ms){const s=Math.max(0,Math.floor(ms/1e3)),d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);return(d?d+"d ":"")+p2(h)+"h "+p2(m)+"m "+p2(s%60)+"s"}
 function det(e){return`<div class="r">${e.r}</div><div class="m">${e.d} · ${e.tm}${e.tbd?' <span class="tag warn">time TBD</span>':""}<br>${e.p?"PNR <b>"+e.p+"</b> · ":""}Booked via ${e.x}</div>`}
 function small(e){return`<div class="tc sm" style="--c:${e.c}"><h2>${e.i} ${e.t}</h2>${det(e)}</div>`}
-let simMs=null;
-function today(){const now=simMs??Date.now(),cur=EV.find(e=>e.a<=now&&now<e.b),up=EV.filter(e=>e.a>now);
- let h="";
- if(now<EV[0].a)h+=`<div class="hero"><div style="font-size:2rem">🧳</div><div class="m" style="color:var(--mute)">Your trip starts in</div><div class="cd">${cdn(EV[0].a-now)}</div></div>`;
- if(cur){const f=(now-cur.a)/(cur.b-cur.a)*100;h+=`<div class="tc" style="--c:${cur.c}"><div class="k">HAPPENING NOW</div><h2>${cur.i} ${cur.t}</h2>${det(cur)}<div class="cd">${cdn(cur.b-now)}</div><div class="m">until arrival</div><div class="pb"><i style="width:${f.toFixed(1)}%"></i></div></div>`}
- if(up.length){const n=up[0];h+=`<div class="tc" style="--c:${n.c}"><div class="k">NEXT UP</div><h2>${n.i} ${n.t}</h2>${det(n)}<div class="cd">${n.tbd?"Time not set":cdn(n.a-now)}</div><div class="m">${n.tbd?"add it to your sheet":"until departure"}</div></div>`;
-  if(up.length>1)h+=`<div class="day">Later</div>`+up.slice(1,4).map(small).join("")}
- else if(!cur)h+=`<div class="hero"><div style="font-size:2.4rem">🏡</div><h2>Welcome home!</h2><div class="m" style="color:var(--mute)">Trip complete · all legs done.</div></div>`;
- document.getElementById("tdy").innerHTML=h}
-today();setInterval(today,1000);
-document.getElementById("sim").onchange=e=>{simMs=e.target.value?new Date(e.target.value).getTime():null;today()};
-document.getElementById("simx").onclick=()=>{simMs=null;document.getElementById("sim").value="";today()};
-function setAct(id){document.querySelectorAll(".stat.link").forEach(x=>x.classList.toggle("act",x.id===id))}
-function openSG(){document.querySelectorAll(".tabs button,.pane").forEach(x=>x.classList.remove("on"));document.getElementById("sg").classList.add("on");setAct("sgLink");window.scrollTo({top:0,behavior:"smooth"})}
+let simMs=null,simTZ=null,LAST="";
+const DEVOFF=-new Date().getTimezoneOffset()*60000;
+function devTZ(){return DEVOFF===SGT?"SGT":DEVOFF===IST?"IST":null}
+function autoTZ(now){return devTZ()||(now>=SGA&&now<SGB?"SGT":"IST")}
+const T0=EV[0].a,T1=EV[EV.length-1].b,DAYB=E(12,0,0),SGA=E(18,5,55,SGT),SGB=E(22,20,35,SGT);
+const MSS=[[T0,"HYD"],[E(13,12,38),"NJT"],[E(17,8,25),"MAA"],[SGA,"SIN"],[E(22,22,10),"MAA"],[E(27,20,55),"HYD"]];
+const LOC=[[T0,"Hyderabad"],[E(13,8,15),"Thiruvananthapuram"],[E(13,12,38),"Nagarcoil"],[E(17,8,25),"Chennai"],[SGA,"Singapore"],[E(22,22,10),"Chennai"],[E(27,20,55),"Hyderabad"]];
+function cdc(ms){const s=Math.max(0,Math.floor(ms/1e3)),d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);return d?d+"d "+p2(h)+"h "+p2(m)+"m":p2(h)+"h "+p2(m)+"m "+p2(s%60)+"s"}
+function chip(now){const fl=EV.filter(e=>e.t.startsWith("Flight")),c=fl.find(e=>e.a<=now&&now<e.b),n=fl.find(e=>e.a>now),el=document.getElementById("fcd");
+ if(c){el.style.display="";el.textContent="\u2708\uFE0F "+c.t.replace("Flight ","")+" \u00b7 lands in "+cdc(c.b-now)}
+ else if(n){el.style.display="";el.textContent="\u2708\uFE0F "+n.t.replace("Flight ","")+" \u00b7 in "+cdc(n.a-now)}
+ else el.style.display="none"}
+function tlHTML(now,cur){const p=Math.min(1,Math.max(0,(now-T0)/(T1-T0))),pc=Math.floor(p*100);
+ const ms=MSS.map((m,i)=>`<span class="msd ${m[0]<=now?"dn2":""} ${i%2?"up":""}" style="left:${((m[0]-T0)/(T1-T0)*100).toFixed(2)}%"><u></u><em>${m[1]}</em></span>`).join("");
+ let where="";for(const l of LOC)if(l[0]<=now)where=l[1];
+ const loc=now>=T1?"Back home \u2014 trip complete":cur?"On the move \u00b7 "+cur.t:"In "+where;
+ const tz=(simMs!=null&&simTZ?simTZ:autoTZ(now))==="SGT"?SGT:IST,dd=new Date(now+tz),dn=Math.min(15,Math.max(1,dd.getUTCDate()-12)),clk=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"][dd.getUTCDay()]+" "+dd.getUTCDate()+" Dec \u00b7 "+p2(dd.getUTCHours())+":"+p2(dd.getUTCMinutes())+" "+(tz===SGT?"SGT":"IST")+(simMs==null&&devTZ()?" \u00b7 from your phone":"");
+ return `<div class="tlc"><div class="tlh"><span><b>${pc}%</b> of the trip done</span><span>Day ${dn} of 15</span></div><div class="tbarw"><div class="tbar"><i style="width:${(p*100).toFixed(2)}%"></i></div>${ms}<b class="here" style="left:${(p*100).toFixed(2)}%"></b></div><div class="tinfo">\u{1F4CD} ${loc}</div><div class="tinfo2">\u{1F552} ${clk}</div></div>`}
+function today(){const now=simMs??Date.now(),cur=EV.find(e=>e.a<=now&&now<e.b),up=EV.filter(e=>e.a>now);chip(now);let h="";
+ const heroH=`<div class="hero"><div style="font-size:2rem">\u{1F9F3}</div><div class="m" style="color:var(--mute)">Your trip starts in</div><div class="cd">${cdn(T0-now)}</div></div>`;
+ if(now<DAYB)h=heroH;
+ else{
+  h+=now<T0?heroH:tlHTML(now,cur);
+  if(now>=SGA&&now<SGB){const d=SGD[Math.min(5,Math.max(1,new Date(now+SGT).getUTCDate()-17))-1];
+   h+=`<div class="k2">TODAY IN SINGAPORE</div><section class="dy" style="--c:${d.c};animation:none"><header><div class="dn"><small>DAY ${d.n}</small><b>${d.dt}</b><span>${d.dw} \u00b7 Dec</span></div><div><h3>${d.t}</h3><p>${d.s}</p></div></header><ul class="st" style="list-style:none">${d.it.map(itHTML).join("")}</ul></section>`}
+  else{
+   if(cur){const f=(now-cur.a)/(cur.b-cur.a)*100;h+=`<div class="tc" style="--c:${cur.c}"><div class="k">HAPPENING NOW</div><h2>${cur.i} ${cur.t}</h2>${det(cur)}<div class="cd">${cdn(cur.b-now)}</div><div class="m">until arrival</div><div class="pb"><i style="width:${f.toFixed(1)}%"></i></div></div>`}
+   if(up.length){const n=up[0];h+=`<div class="tc" style="--c:${n.c}"><div class="k">NEXT UP</div><h2>${n.i} ${n.t}</h2>${det(n)}<div class="cd">${n.tbd?"Time not set":cdn(n.a-now)}</div><div class="m">${n.tbd?"add it to your sheet":"until departure"}</div></div>`;
+    if(up.length>1)h+=`<div class="day">Later</div>`+up.slice(1,4).map(small).join("")}
+   else if(!cur)h+=`<div class="hero"><div style="font-size:2.4rem">\u{1F3E1}</div><h2>Welcome home!</h2><div class="m" style="color:var(--mute)">Trip complete \u00b7 all legs done.</div></div>`}}
+ if(h!==LAST){LAST=h;document.getElementById("tdy").innerHTML=h}}
+const SIMN="Month and year stay fixed. Auto uses your phone\u2019s time zone when it is India or Singapore, otherwise the trip schedule.";
+function simUpd(){const d=document.getElementById("sd").value,t=document.getElementById("stm").value,z=document.getElementById("stz").value,n=document.getElementById("simn");
+ if(!d){simMs=null;simTZ=null;LAST="";today();n.textContent=SIMN;return}
+ const [h,m]=(t||"12:00").split(":").map(Number),base=Date.UTC(2026,11,+d,h,m),i=base-IST,g=base-SGT;let tz;
+ if(z==="IST"){simMs=i;tz="IST"}else if(z==="SGT"){simMs=g;tz="SGT"}else{const dz=devTZ();if(dz){tz=dz;simMs=dz==="SGT"?g:i}else{const sg=g>=SGA&&g<SGB;simMs=sg?g:i;tz=sg?"SGT":"IST"}}
+ simTZ=tz;LAST="";today();n.textContent="Previewing "+d+" Dec 2026, "+p2(h)+":"+p2(m)+" "+tz+(tz==="SGT"?" (Singapore time)":" (India time)")}
+document.getElementById("sd").onchange=()=>{if(document.getElementById("sd").value&&!document.getElementById("stm").value)document.getElementById("stm").value="12:00";simUpd()};
+document.getElementById("stm").onchange=simUpd;document.getElementById("stz").onchange=simUpd;
+document.getElementById("simx").onclick=()=>{document.getElementById("sd").value="";document.getElementById("stm").value="";document.getElementById("stz").value="auto";simUpd()};
+let MODE="home";
+function setMode(m){MODE=m;document.getElementById("trow").style.display=m==="travels"?"":"none";setAct()}
+function setAct(id){const mb={singapore:"sgLink",travels:"travBtn"}[MODE];document.querySelectorAll(".stat.link").forEach(x=>x.classList.toggle("act",x.id===id||x.id===mb))}
+function openSG(){document.querySelectorAll(".tabs button,.pane").forEach(x=>x.classList.remove("on"));document.getElementById("sg").classList.add("on");setMode("singapore");window.scrollTo({top:0,behavior:"smooth"})}
 const sgl=document.getElementById("sgLink");sgl.onclick=openSG;sgl.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openSG()}};
 
 const FL=[
@@ -293,11 +354,12 @@ const TR=[
 function bp(x,i){return`<div class="bp" style="--c:${x.c};animation-delay:${i*.08}s"><div class="rt"><span>${x.f}</span><span class="ln"></span><span class="ic">${x.ic}</span><span class="ln"></span><span>${x.t}</span></div><div class="cities"><span>${x.fn}</span><span>${x.tn}</span></div><div class="tms"><span>${x.d1} · ${x.t1}</span><span>${x.d2} · ${x.t2}</span></div><div class="fg"><div><small>${x.k}</small>${x.num}</div><div><small>DURATION</small>${x.dur}</div><div><small>PNR</small>${x.pnr?`<b>${x.pnr}</b><button class="cp" data-c="${x.pnr}">Copy</button>`:"Not entered"}</div><div><small>BOOKED VIA</small>${x.by}</div><div><small>PAID</small>${x.paid}</div></div>${x.note?`<div class="nt">${x.note}</div>`:""}</div>`}
 document.getElementById("flc").innerHTML=FL.map(bp).join("");document.getElementById("trc").innerHTML=TR.map(bp).join("");
 document.addEventListener("click",e=>{const b=e.target.closest(".cp");if(!b)return;const v=b.dataset.c,done=()=>{b.textContent="Copied";setTimeout(()=>b.textContent="Copy",1200)};function fb(){const t=document.createElement("textarea");t.value=v;document.body.appendChild(t);t.select();try{document.execCommand("copy")}catch(_){}t.remove();done()}try{navigator.clipboard.writeText(v).then(done,fb)}catch(_){fb()}});
-function openP(id){document.querySelectorAll(".tabs button,.pane").forEach(x=>x.classList.remove("on"));document.getElementById(id).classList.add("on");setAct({fl:"flLink",tr:"trLink"}[id]);window.scrollTo({top:0,behavior:"smooth"})}
-[["flLink","fl"],["trLink","tr"]].forEach(([a,p])=>{const el2=document.getElementById(a);el2.onclick=()=>openP(p);el2.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openP(p)}}});
+function openP(id){document.querySelectorAll(".tabs button,.pane").forEach(x=>x.classList.remove("on"));document.getElementById(id).classList.add("on");setAct({fl:"flLink",tr:"trLink",ev:"evLink"}[id]);window.scrollTo({top:0,behavior:"smooth"})}
+[["flLink","fl"],["trLink","tr"],["evLink","ev"]].forEach(([a,p])=>{const el2=document.getElementById(a);el2.onclick=()=>openP(p);el2.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openP(p)}}});
 
 const SGD=[{"n": 1, "dt": "18", "dw": "Fri", "c": "#1b998b", "t": "Arrival, Changi & Marina Bay", "s": "Land, explore Jewel, then an evening at the Bay", "it": [{"t": "05:55", "h": "Land at Changi", "d": "SQ 529 from Chennai", "k": "fixed"}, {"t": "Until 11:00", "h": "Explore Changi Airport", "d": "From landing time until 11 AM", "l": ["Rain Vortex", "Pokémon Center", "Apple Store", "Canopy Park"], "nt": "Many Jewel shops and Canopy Park open around 10 AM, so check the opening hours."}, {"t": "11:00", "h": "MRT to the hotel", "d": "Weave Suites – Hillside · reach by 12:00", "m": "https://maps.app.goo.gl/FyjaAQucJM4ckYtV7", "ml": "Weave Suites – Hillside"}, {"t": "12:00", "h": "Lunch at a hawker centre", "d": "Then explore the area around the hotel"}, {"t": "16:00", "h": "Supertrees & Marina Bay", "d": "See the Supertree lights and walk around Marina Bay Sands", "l": ["Gardens by the Bay", "Cloud Forest", "Flower Dome", "Merlion", "Helix Bridge", "ArtScience Museum", "Marina One", "Singapore River", "Night-view bicycle ride"]}, {"t": "Optional", "h": "Capita Spring Sky Garden", "d": "51st floor", "k": "opt"}, {"t": "Night", "h": "Family event: Haldi", "k": "fam"}]}, {"n": 2, "dt": "19", "dw": "Sat", "c": "#3a6ea5", "t": "Heritage morning & family lunch", "s": "Fort Canning, old Singapore, then neighbourhood wandering", "it": [{"t": "Morning", "h": "Fort Canning", "l": ["Sang Nila Utama Garden"]}, {"t": "Then", "h": "Explore local spots", "l": ["Old Hill Street Police Station", "CHIJMES"]}, {"t": "12:30", "h": "Lunch at Nia’s grandpa’s house", "k": "fam"}, {"t": "Afternoon", "h": "Rest"}, {"t": "Open timing", "h": "Wander the neighbourhoods", "d": "No fixed timings yet", "l": ["Haji Lane", "Arab Street", "Sultan Mosque", "Kampong Glam", "Bugis", "Chinatown"], "k": "open"}, {"t": "Optional", "h": "Joo Chiat Road", "d": "Colourful Peranakan shophouses, cafés and local food", "k": "opt"}]}, {"n": 3, "dt": "20", "dw": "Sun", "c": "#d6336c", "t": "Wedding day", "s": "The whole day, then a quiet night on the water", "it": [{"t": "All day", "h": "Wedding", "k": "fam"}, {"t": "Night", "h": "Clarke Quay waterfront boat cruise"}]}, {"n": 4, "dt": "21", "dw": "Mon", "c": "#9b5de5", "t": "Dooms day & Sentosa", "s": "Early start, then the island in the afternoon", "it": [{"t": "06:00", "h": "Catch the MRT", "d": "To get to the cinema on time"}, {"t": "07:30", "h": "Avengers: Doomsday", "d": "Shaw Theatres Lido, Orchard Road", "m": "https://maps.app.goo.gl/Hxg4V9U6wW5iwP9X9", "ml": "Shaw Theatres Lido", "k": "fixed"}, {"t": "Afternoon", "h": "Sentosa Express to Sentosa", "d": "After the movie ends", "l": ["Palawan Beach", "Siloso Beach", "Fort Siloso"]}, {"t": "Optional", "h": "Add-ons on Sentosa", "l": ["Oceanarium", "Skyline Luge", "Jurassic World", "Wings of Time Fireworks"], "k": "opt"}, {"t": "Evening", "h": "Back from Sentosa", "d": "Wind down on the waterfront side", "l": ["VivoCity", "Keppel Bay Bridge"]}]}, {"n": 5, "dt": "22", "dw": "Tue", "c": "#f2a900", "t": "Last day & flight home", "s": "Gardens, shopping, then Changi", "it": [{"t": "Morning", "h": "Singapore Botanic Gardens"}, {"t": "Then", "h": "Local shopping and a café"}, {"t": "14:35", "h": "Reach Changi Airport", "d": "At least 6 hours before the flight", "k": "fixed"}, {"t": "20:35", "h": "Fly to Chennai", "d": "SQ 528, lands 22:10", "k": "fixed"}]}],SGTAG={"opt": "OPTIONAL", "fam": "FAMILY", "fixed": "FIXED", "open": "OPEN SLOT"};
-document.getElementById("sgc").innerHTML=SGD.map((d,i)=>`<section class="dy" id="sgd${d.n}" style="--c:${d.c};animation-delay:${i*.08}s"><header><div class="dn"><small>DAY ${d.n}</small><b>${d.dt}</b><span>${d.dw} · Dec</span></div><div><h3>${d.t}</h3><p>${d.s}</p></div></header><ul class="st" style="list-style:none">${d.it.map(x=>`<li class="it ${x.k||""}"><time>${x.t}</time><div><b>${x.h}${x.k?`<em class="tg">${SGTAG[x.k]}</em>`:""}</b>${x.d?`<div class="d">${x.d}</div>`:""}${x.l?`<div class="pl">${x.l.map(y=>`<i>${y}</i>`).join("")}</div>`:""}${x.nt?`<div class="nt2">${x.nt}</div>`:""}${x.m?`<a class="mp" href="${x.m}" target="_blank" rel="noopener">📍 Open ${x.ml} in Maps</a>`:""}</div></li>`).join("")}</ul></section>`).join("");
+function itHTML(x){return `<li class="it ${x.k||""}"><time>${x.t}</time><div><b>${x.h}${x.k?`<em class="tg">${SGTAG[x.k]}</em>`:""}</b>${x.d?`<div class="d">${x.d}</div>`:""}${x.l?`<div class="pl">${x.l.map(y=>`<i>${y}</i>`).join("")}</div>`:""}${x.nt?`<div class="nt2">${x.nt}</div>`:""}${x.m?`<a class="mp" href="${x.m}" target="_blank" rel="noopener">📍 Open ${x.ml} in Maps</a>`:""}</div></li>`}
+document.getElementById("sgc").innerHTML=SGD.map((d,i)=>`<section class="dy" id="sgd${d.n}" style="--c:${d.c};animation-delay:${i*.08}s"><header><div class="dn"><small>DAY ${d.n}</small><b>${d.dt}</b><span>${d.dw} · Dec</span></div><div><h3>${d.t}</h3><p>${d.s}</p></div></header><ul class="st" style="list-style:none">${d.it.map(itHTML).join("")}</ul></section>`).join("");
 document.getElementById("sgn").innerHTML=SGD.map(d=>`<button style="--c:${d.c}" data-d="${d.n}">Day ${d.n} · ${d.dt} Dec</button>`).join("");
 document.querySelectorAll("#sgn button").forEach(b=>b.onclick=()=>document.getElementById("sgd"+b.dataset.d).scrollIntoView({behavior:"smooth",block:"start"}));
 const TV=[
@@ -318,12 +380,20 @@ function drawVisit(){const esc=x=>String(x).replace(/&/g,"&amp;").replace(/</g,"
  svw.querySelectorAll(".vh").forEach(b=>b.onclick=()=>{const i=+b.dataset.i;open=open===i?-1:i;
   svw.querySelectorAll(".vh").forEach(x=>{const on=+x.dataset.i===open;x.classList.toggle("on",on);x.setAttribute("aria-expanded",on)});
   if(open<0){pn.innerHTML="";return}const x=items[open];
-  pn.innerHTML=`<div class="vp" style="--c:${x.c}"><h3>${x.t}</h3>${x.lg?`<p class="lg">\u2615 = food / caf\u00e9</p>`:""}${lst(x.l)}</div>`})}
+  pn.innerHTML=`<div class="vp" style="--c:${x.c}"><h3>${x.t}</h3>${x.lg?`<p class="lg">\u2615 = food / caf\u00e9</p>`:""}${lst(x.l)}</div>`});svw.querySelector(".vh").click()}
 document.querySelectorAll("#sgseg button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#sgseg button").forEach(x=>x.classList.toggle("on",x===b));const v=b.dataset.v==="visit";document.getElementById("sgplan").style.display=v?"none":"";svw.style.display=v?"":"none";if(v)drawVisit()});
+const lb=document.getElementById("liveBtn");lb.onclick=()=>{setMode("home");document.querySelector('.tabs button[data-t="today"]').click()};
+const tb=document.getElementById("travBtn"),goToday=()=>document.querySelector('.tabs button[data-t="today"]').click();
+tb.onclick=()=>{if(MODE==="travels"){goToday();setMode("home");return}document.querySelector('.tabs button[data-t="tl"]').click();setMode("travels");window.scrollTo({top:0,behavior:"smooth"})};
+tb.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();tb.click()}};
+new MutationObserver(()=>lb.classList.toggle("on",document.getElementById("today").classList.contains("on"))).observe(document.getElementById("today"),{attributes:true,attributeFilter:["class"]});
+const EVT=[{c:"#9b5de5",ic:"\u{1F3AC}",t:"Avengers: Doomsday",v:"Shaw Theatres Lido, Orchard Road",d:"Mon 21 Dec \u00b7 07:30",k:"Movie",lv:"Catch the MRT at 06:00",h:"Lido Hall 1",st:"B11, B12",ao:"Large Popcorn Combo",tot:"$35.90",m:"https://maps.app.goo.gl/Hxg4V9U6wW5iwP9X9",ml:"Shaw Theatres Lido"}];
+document.getElementById("evc").innerHTML=EVT.map((x,i)=>`<div class="bp" style="--c:${x.c};animation-delay:${i*.08}s"><div class="rt" style="font-size:1.4rem"><span>${x.ic}</span><span>${x.t}</span></div><div class="cities"><span>${x.v}</span></div><div class="tms"><span>${x.d}</span></div><div class="fg"><div><small>TYPE</small>${x.k}</div><div><small>STATUS</small>Booked &amp; confirmed</div><div><small>PLAN</small>${x.lv}</div><div><small>HALL</small>${x.h}</div><div><small>SEATS</small>${x.st}</div><div><small>ADD-ONS</small>${x.ao}</div><div><small>GRAND TOTAL</small><b>${x.tot}</b></div></div><a class="mp" style="--c:${x.c}" href="${x.m}" target="_blank" rel="noopener">\u{1F4CD} Open ${x.ml} in Maps</a></div>`).join("");
 // tabs
 document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{
  document.querySelectorAll(".tabs button,.pane").forEach(x=>x.classList.remove("on"));
  setAct();b.classList.add("on");document.getElementById(b.dataset.t).classList.add("on");
  if(b.dataset.t==="cost")setTimeout(()=>document.querySelectorAll(".bar").forEach(x=>x.style.width=x.dataset.w+"%"),50)});
 document.querySelectorAll("[data-n]").forEach(e=>{const n=+e.dataset.n;let i=0;const iv=setInterval(()=>{e.textContent=++i;if(i>=n)clearInterval(iv)},150)});
+today();setInterval(today,1000);
 </script></body></html>
